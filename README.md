@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="./github-banner.png" alt="Gloryana Banner" width="100%">
+</p>
 # Hi 👋 I'm Gloryana
 
 🎨 UI/UX Designer passionate about creating meaningful digital experiences.
