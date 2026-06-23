@@ -10,12 +10,12 @@
 - 🔍 UX Research & User-Centered Design
 - 🎯 Interaction Design & Design Systems
 - 🤖 Exploring AI-Assisted Product Design
-- 💻 Learning Vibe Coding with Framer & Lovable
+- 💻 Vibe Coding with Framer, Lovable and antigravity.google
 - 🌱 Building accessible and intuitive products
 
 ## Tools & Platforms
 
-Figma • FigJam • Framer • Canva • Miro • Notion • ChatGPT • Claude AI
+Figma • FigJam • Framer • Canva • Notion • ChatGPT • Claude AI • Gemini • antigravity • Lovable 
 
 ## Featured Projects
 
