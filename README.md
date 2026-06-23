@@ -1,2 +1,34 @@
-# Gloryana
-UI/UX Designer | UX Research | Framer | AI Powered Product Design
+# Hi 👋 I'm Gloryana
+
+🎨 UI/UX Designer passionate about creating meaningful digital experiences.
+
+## About Me
+
+- 🔍 UX Research & User-Centered Design
+- 🎯 Interaction Design & Design Systems
+- 🤖 Exploring AI-Assisted Product Design
+- 💻 Learning Vibe Coding with Framer & Lovable
+- 🌱 Building accessible and intuitive products
+
+## Tools & Platforms
+
+Figma • FigJam • Framer • Canva • Miro • Notion • ChatGPT • Claude AI
+
+## Featured Projects
+
+### 🚺 Her Voice 366
+Women's Safety & Wellness App
+
+### 💎 Glimmer Pearls
+Jewelry E-Commerce Experience
+
+### 🤖 HOOOD
+AI Prompt Sharing Platform
+
+## Connect With Me
+
+🌐 Portfolio: https://gloryana.framer.ai
+
+💼 LinkedIn: https://linkedin.com/in/gloryana
+
+🎨 Behance: https://behance.net/gloryana
