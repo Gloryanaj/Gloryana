@@ -1,7 +1,7 @@
 <p align="center">
-  <img src="./github-banner.png" alt="Gloryana Banner" width="100%">
+  <img src="./github-banner.png.png" alt="Gloryana Banner" width="100%">
 </p>
-# Hi 👋 I'm Gloryana
+## 👋 Welcome World
 
 🎨 UI/UX Designer passionate about creating meaningful digital experiences.
 
